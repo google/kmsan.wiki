@@ -60,8 +60,9 @@
 1.  Use of uninitialized memory in `inet_ehash_insert()`
     *   Status: [fixed upstream](https://github.com/torvalds/linux/commit/d7efc6c11b277d9d80b99b1334a78bfe7d7edf10) by Eric Dumazet
 1.  Buffer overflow in `verify_address_len()`
-    *   Status: [fixed upstream](https://github.com/torvalds/linux/commit/06b335cb51af018d5feeff5dd4fd53847ddb675a) by Eric Biggers
-
+    *   Status: [fixed upstream (https://github.com/torvalds/linux/commit/06b335cb51af018d5feeff5dd4fd53847ddb675a) by Eric Biggers
+1.  Insufficient validation of user provided tunnel names in `vti6_tnl_create()`
+    *   Status: [fixed upstream](https://github.com/torvalds/linux/commit/537b361fbcbcc3cd6fe2bb47069fd292b9256d16) by Eric Dumazet
 
 ### Confirmed bug reports by others:
 1.  [`deprecated_sysctl_warning()` reads uninit memory](https://lkml.org/lkml/2017/5/24/498)
