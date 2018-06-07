@@ -63,7 +63,8 @@
     *   Status: [fixed upstream (https://github.com/torvalds/linux/commit/06b335cb51af018d5feeff5dd4fd53847ddb675a) by Eric Biggers
 1.  Insufficient validation of user provided tunnel names in `vti6_tnl_create()`
     *   Status: [fixed upstream](https://github.com/torvalds/linux/commit/537b361fbcbcc3cd6fe2bb47069fd292b9256d16) by Eric Dumazet
-
+1.  Information disclosure in `vhost/vhost.c:vhost_new_msg()` (CVE-2018-1118)
+    *   Status: [patch in flight](https://lkml.org/lkml/2018/4/27/833)
 ### Confirmed bug reports by others:
 1.  [`deprecated_sysctl_warning()` reads uninit memory](https://lkml.org/lkml/2017/5/24/498)
 1.  [`struct sockaddr` length not checked in `llcp_sock_connect()`](https://github.com/torvalds/linux/commit/608c4adfcabab220142ee335a2a003ccd1c0b25b)
