@@ -6,3 +6,4 @@ See also the [trophies page](https://github.com/google/kmsan/wiki/KMSAN-Trophies
 
 Old bug writeups moved here:
 1. [Bug in radix_tree_insert()](https://github.com/google/kmsan/wiki/Bug-in-radix_tree_insert())
+1. [Bug in packet_bind_spkt()](https://github.com/google/kmsan/wiki/Bug-in-packet_bind_spkt())
