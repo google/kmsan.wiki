@@ -129,3 +129,11 @@
 1. [`KMSAN: kernel-infoleak in kvm_write_guest_page`](https://github.com/torvalds/linux/commit/bcbfbd8ec21096027f1ee13ce6c185e8175166f6)
 1. [`KMSAN: kernel-infoleak in kvm_arch_vcpu_ioctl`](https://github.com/torvalds/linux/commit/7f9ad1dfa3c768d1116c2dbacd7a09f9a871534e)
 1. [`KMSAN: kernel-infoleak in _copy_to_iter`](https://github.com/torvalds/linux/commit/688838934c231bb08f46db687e57f6d8bf82709c) (fix by Eric Dumazet)
+1. [`KMSAN: uninit-value in packet_sendmsg`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=99137b7888f4058087895d035d81c6b2d31015c5) (fix by Willem de Bruijn)
+1. [`KMSAN: uninit-value in __inet6_bind`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=fb24274546310872eeeaf3d1d53799d8414aa0f2) (fix by Cong Wang)
+1. [`KMSAN: kernel-infoleak in sctp_getsockopt`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=4a2eb0c37b4759416996fbb4c45b932500cf06d3) (fix by Xin Long)
+1. [`KMSAN: kernel-infoleak in capi_unlocked_ioctl`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=d63967e475ae10f286dbd35e189cb241e0b1f284) (fix by Eric Dumazet)
+1. [`KMSAN: uninit-value in check_6rd`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=cb9f1b783850b14cbd7f87d061d784a666dfba1f) (fix by Willem de Bruijn)
+1. [`KMSAN: uninit-value in vti6_tnl_xmit`](https://github.com/torvalds/linux/commit/cb9f1b783850b14cbd7f87d061d784a666dfba1f) (fix by Willem de Bruijn)
+
+Last update: 22.02.2019
