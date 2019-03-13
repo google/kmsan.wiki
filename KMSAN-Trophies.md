@@ -73,8 +73,8 @@
 1.  [uninitialized default host->id in `nvmf_host_default()`](https://github.com/torvalds/linux/commit/6b018235b4daabae96d855219fae59c3fb8be417)
 
 ### Bugs reported by syzbot:
-1. [`KMSAN: uninit-value in pppoe_connect`](https://github.com/torvalds/linux/commit/a49e2f5d5fb141884452ddb428f551b123d436b5)
-1. [`KMSAN: uninit-value in pppol2tp_connect`](https://github.com/torvalds/linux/commit/eb1c28c05894a4b1f6b56c5bf072205e64cfa280)
+1. [`KMSAN: uninit-value in pppoe_connect`](https://github.com/torvalds/linux/commit/a49e2f5d5fb141884452ddb428f551b123d436b5) (fix by Guillaume Nault)
+1. [`KMSAN: uninit-value in pppol2tp_connect`](https://github.com/torvalds/linux/commit/eb1c28c05894a4b1f6b56c5bf072205e64cfa280) (fix by Guillaume Nault)
 1. [`KMSAN: uninit-value in fib6_new_table`](https://github.com/torvalds/linux/commit/aa8f8778493c85fff480cdf8b349b1e1dcb5f243) (fix by Eric Dumazet)
 1. [`KMSAN: uninit-value in packet_set_ring`](https://github.com/torvalds/linux/commit/5171b37d959641bbc619781caf62e61f7b940871)
 1. [`KMSAN: uninit-value in netif_skb_features`](https://github.com/torvalds/linux/commit/7ce2367254e84753bceb07327aaf5c953cfce117)
@@ -135,5 +135,21 @@
 1. [`KMSAN: kernel-infoleak in capi_unlocked_ioctl`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=d63967e475ae10f286dbd35e189cb241e0b1f284) (fix by Eric Dumazet)
 1. [`KMSAN: uninit-value in check_6rd`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=cb9f1b783850b14cbd7f87d061d784a666dfba1f) (fix by Willem de Bruijn)
 1. [`KMSAN: uninit-value in vti6_tnl_xmit`](https://github.com/torvalds/linux/commit/cb9f1b783850b14cbd7f87d061d784a666dfba1f) (fix by Willem de Bruijn)
+1. [`KMSAN: uninit-value in gue6_err`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=26fc181e6cacacd4837da7ffe0c871134a421600) (fix by Eric Dumazet)
+1. [`KMSAN: kernel-infoleak in sctp_getsockopt (2)`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=400b8b9a2a17918f8ce00786f596f530e7f30d50) (fix by Xin Long)
+1. [`KMSAN: uninit-value in tipc_conn_rcv_sub`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=a88289f4ddee4165d5f796bd99e09eec3133c16b) (fix by Ying Xue)
+1. [`KMSAN: uninit-value in gue_err`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=26fc181e6cacacd4837da7ffe0c871134a421600) (fix by Eric Dumazet)
+1. [`KMSAN: uninit-value in tipc_nl_compat_dumpit`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=2753ca5d9009c180dbfd4c802c80983b4b6108d1) (fix by Ying Xue)
+1. [`KMSAN: kernel-infoleak in vmx_get_nested_state`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=3a33d030daaa7c507e1c12d5adcf828248429593) (fix by Tom Roeder)
+1. [`KMSAN: uninit-value in kvm_clear_dirty_log_protect`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=98938aa8edd66dc95024d7c936a4bc315f6615ff) (fix by Tomas Bortoli)
+1. [`KMSAN: uninit-value in tipc_nl_compat_link_reset_stats`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=8b66fee7f8ee18f9c51260e7a43ab37db5177a05) (fix by Ying Xue)
+1. [`KMSAN: kernel-infoleak in move_addr_to_user`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=7d033c9f6a7fd3821af75620a0257db87c2b552a) (fix by Eric Dumazet)
+1. [`KMSAN: uninit-value in tipc_nl_compat_bearer_enable`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=0762216c0ad2a2fccd63890648eca491f2c83d9a) (fix by Ying Xue)
+1. [`KMSAN: uninit-value in tipc_nl_compat_link_set (2)`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=edf5ff04a45750ac8ce2435974f001dc9cfbf055) (fix by Ying Xue)
+1. [`KMSAN: uninit-value in tipc_nl_compat_name_table_dump`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=974cb0e3e7c963ced06c4e32c5b2884173fa5e01) (fix by Ying Xue)
+1. [`KMSAN: uninit-value in tipc_nl_compat_doit`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=2753ca5d9009c180dbfd4c802c80983b4b6108d1) (fix by Ying Xue)
+1. [`KMSAN: kernel-infoleak in kvm_vcpu_write_guest_page`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=3a33d030daaa7c507e1c12d5adcf828248429593) (fix by Tom Roeder)
+1. [`KMSAN: uninit-value in tipc_subscrb_rcv_cb`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=a88289f4ddee4165d5f796bd99e09eec3133c16b) (fix by Ying Xue)
+1. [`KMSAN: uninit-value in batadv_interface_tx`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=4ffcbfac60642f63ae3d80891f573ba7e94a265c) (fix by Eric Dumazet)
 
-Last update: 22.02.2019
+Last update: 13.03.2019
