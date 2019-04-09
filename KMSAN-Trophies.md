@@ -151,5 +151,10 @@
 1. [`KMSAN: kernel-infoleak in kvm_vcpu_write_guest_page`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=3a33d030daaa7c507e1c12d5adcf828248429593) (fix by Tom Roeder)
 1. [`KMSAN: uninit-value in tipc_subscrb_rcv_cb`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=a88289f4ddee4165d5f796bd99e09eec3133c16b) (fix by Ying Xue)
 1. [`KMSAN: uninit-value in batadv_interface_tx`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=4ffcbfac60642f63ae3d80891f573ba7e94a265c) (fix by Eric Dumazet)
+1. [`KMSAN: uninit-value in mpol_rebind_mm`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=2e25644e8da4ed3a27e7b8315aaae74660be72dc) (fix by Vlastimil Babka)
+1. [`KMSAN: kernel-infoleak in move_addr_to_user (2)`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=163d1c3d6f17556ed3c340d3789ea93be95d6c28) (fix by Eric Dumazet)
+1. [`KMSAN: uninit-value in gue_err (2)`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=5355ed6388e23b69a00d48398a68d022135e6486) (fix by Eric Dumazet)
+1. [`KMSAN: uninit-value in gue6_err (2)`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=5355ed6388e23b69a00d48398a68d022135e6486) (fix by Eric Dumazet)
+1. [`KMSAN: kernel-infoleak in video_usercopy`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=f45f3f753b0a3d739acda8e311b4f744d82dc52a) (fix by Hans Verkuil)
 
-Last update: 13.03.2019
+Last update: 09.04.2019
