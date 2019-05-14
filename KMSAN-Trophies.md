@@ -156,5 +156,11 @@
 1. [`KMSAN: uninit-value in gue_err (2)`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=5355ed6388e23b69a00d48398a68d022135e6486) (fix by Eric Dumazet)
 1. [`KMSAN: uninit-value in gue6_err (2)`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=5355ed6388e23b69a00d48398a68d022135e6486) (fix by Eric Dumazet)
 1. [`KMSAN: kernel-infoleak in video_usercopy`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=f45f3f753b0a3d739acda8e311b4f744d82dc52a) (fix by Hans Verkuil)
+1. [`KMSAN: uninit-value in mpol_rebind_mm`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=2e25644e8da4ed3a27e7b8315aaae74660be72dc) (fix by Vlastimil Babka)
+1. [`KMSAN: uninit-value in tipc_nl_compat_bearer_enable (2)`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=6f07e5f06c8712acc423485f657799fc8e11e56c) (fix by Xin Long)
+1. [`KMSAN: uninit-value in tipc_nl_compat_link_set (3)`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=8c63bf9ab4be8b83bd8c34aacfd2f1d2c8901c8a) (fix by Xin Long)
+1. [`KMSAN: kernel-infoleak in sctp_getsockopt (3)`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=09279e615c81ce55e04835970601ae286e3facbe) (fix by Xin Long)
+1. [`KMSAN: uninit-value in tipc_nl_compat_name_table_dump (2)`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=2ac695d1d602ce00b12170242f58c3d3a8e36d04) (fix by Xin Long)
+1. [`KMSAN: uninit-value in ip6_compressed_string`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=7c2bd9a39845bfb6d72ddb55ce737650271f6f96) (fix by Tetsuo Handa)
 
-Last update: 09.04.2019
+Last update: 14.05.2019
