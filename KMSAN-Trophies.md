@@ -162,5 +162,13 @@
 1. [`KMSAN: kernel-infoleak in sctp_getsockopt (3)`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=09279e615c81ce55e04835970601ae286e3facbe) (fix by Xin Long)
 1. [`KMSAN: uninit-value in tipc_nl_compat_name_table_dump (2)`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=2ac695d1d602ce00b12170242f58c3d3a8e36d04) (fix by Xin Long)
 1. [`KMSAN: uninit-value in ip6_compressed_string`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=7c2bd9a39845bfb6d72ddb55ce737650271f6f96) (fix by Tetsuo Handa)
+1. [`KMSAN: uninit-value in tomoyo_check_unix_address`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=e6193f78bb689f3f424559bb45f4a091c8b314df) (fix by Tetsuo Handa)
+1. [`KMSAN: uninit-value in rtnl_stats_get`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=69f23a09daf9790acb801aaef4bc7aea6f69eec1) (fix by Eric Dumazet)
+1. [`KMSAN: uninit-value in rds_bind`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=dd3ac9a684358b8c1d5c432ca8322aaf5e4f28ee) (fix by Tetsuo Handa)
+1. [`KMSAN: uninit-value in tomoyo_check_inet_address`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=e6193f78bb689f3f424559bb45f4a091c8b314df) (fix by Tetsuo Handa)
+1. [`KMSAN: uninit-value in rtnl_stats_dump`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=69f23a09daf9790acb801aaef4bc7aea6f69eec1) (fix by Eric Dumazet)
+1. [`KMSAN: uninit-value in rds_connect`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=dd3ac9a684358b8c1d5c432ca8322aaf5e4f28ee) (fix by Tetsuo Handa)
+1. [`KMSAN: uninit-value in br_mdb_ip_get`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=1515a63fc413f160d20574ab0894e7f1020c7be2) (fix by Nikolay Aleksandrov)
+1. [`KMSAN: uninit-value in aa_fqlookupn_profile`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=250f2da49cb8e582215a65c03f50e8ddf5cd119c) (fix by Zubin Mithra)
 
-Last update: 14.05.2019
+Last update: 11.06.2019
