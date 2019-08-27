@@ -170,5 +170,10 @@
 1. [`KMSAN: uninit-value in rds_connect`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=dd3ac9a684358b8c1d5c432ca8322aaf5e4f28ee) (fix by Tetsuo Handa)
 1. [`KMSAN: uninit-value in br_mdb_ip_get`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=1515a63fc413f160d20574ab0894e7f1020c7be2) (fix by Nikolay Aleksandrov)
 1. [`KMSAN: uninit-value in aa_fqlookupn_profile`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=250f2da49cb8e582215a65c03f50e8ddf5cd119c) (fix by Zubin Mithra)
+1. [`KMSAN: kernel-infoleak in copy_siginfo_to_user (2)`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=f6e2aa91a46d2bc79fce9b93a988dbe7655c90c0) (fix by Eric W. Biederman)
+1. [`KMSAN: uninit-value in tcp_create_openreq_child`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=85f9aa7565bd79b039325f2c01af7ffa717924df) (fix by Eric Dumazet)
+1. [`KMSAN: uninit-value in tipc_nl_compat_bearer_disable`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=4f07b80c973348a99b5d2a32476a2e7877e94a05) (fix by Xin Long)
+1. [`KMSAN: uninit-value in bond_start_xmit (2)`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=9d1bc24b52fb8c5d859f9a47084bf1179470e04c) (fix by Cong Wang)
+1. [`KMSAN: uninit-value in ax88772_bind`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=78226f6eaac80bf30256a33a4926c194ceefdf36) (fix by Phong Tran)
 
-Last update: 11.06.2019
+Last update: 27.08.2019
