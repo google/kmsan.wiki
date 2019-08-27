@@ -126,7 +126,7 @@
 1. [`KMSAN: uninit-value in dev_uc_add_excl`](https://github.com/torvalds/linux/commit/da71577545a52be3e0e9225a946e5fd79cfab015) (fix by Ido Schimmel)
 1. [`KMSAN: uninit-value in ip_tunnel_lookup`](https://github.com/torvalds/linux/commit/b0350d51f001e6edc13ee4f253b98b50b05dd401) (fix by Jiri Benc)
 1. [`KMSAN: uninit-value in linear_transfer`](https://github.com/torvalds/linux/commit/65766ee0bf7fe8b3be80e2e1c3ef54ad59b29476) (fix by Takashi Iwai)
-1. [`KMSAN: kernel-infoleak in kvm_write_guest_page`](https://github.com/torvalds/linux/commit/bcbfbd8ec21096027f1ee13ce6c185e8175166f6) (fix by Takashi Iwai)
+1. [`KMSAN: kernel-infoleak in kvm_write_guest_page`](https://github.com/torvalds/linux/commit/bcbfbd8ec21096027f1ee13ce6c185e8175166f6) (fix by Liran Alon)
 1. [`KMSAN: kernel-infoleak in kvm_arch_vcpu_ioctl`](https://github.com/torvalds/linux/commit/7f9ad1dfa3c768d1116c2dbacd7a09f9a871534e) (fix by Liran Alon)
 1. [`KMSAN: kernel-infoleak in _copy_to_iter`](https://github.com/torvalds/linux/commit/688838934c231bb08f46db687e57f6d8bf82709c) (fix by Eric Dumazet)
 1. [`KMSAN: uninit-value in packet_sendmsg`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=99137b7888f4058087895d035d81c6b2d31015c5) (fix by Willem de Bruijn)
