@@ -14,7 +14,7 @@
         upstream](https://github.com/torvalds/linux/commit/540e2894f7905538740aaf122bd8e0548e1c34a4)
 1.  [too short socket address passed to
     `selinux_socket_bind()`](https://lkml.org/lkml/2017/3/3/524)
-    *   Status: reported upstream
+    *   Status: [fixed upstream](https://github.com/torvalds/linux/commit/e2f586bd83177d22072b275edd4b8b872daba924)
 1.  [uninitialized `msg.msg_flags` in `recvfrom`
     syscall](https://lkml.org/lkml/2017/3/7/361)
     *   Status: [fixed
