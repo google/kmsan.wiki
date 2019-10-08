@@ -176,5 +176,13 @@
 1. [`KMSAN: uninit-value in tipc_nl_compat_bearer_disable`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=4f07b80c973348a99b5d2a32476a2e7877e94a05) (fix by Xin Long)
 1. [`KMSAN: uninit-value in bond_start_xmit (2)`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=9d1bc24b52fb8c5d859f9a47084bf1179470e04c) (fix by Cong Wang)
 1. [`KMSAN: uninit-value in ax88772_bind`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=78226f6eaac80bf30256a33a4926c194ceefdf36) (fix by Phong Tran)
+1. [`KMSAN: uninit-value in read_eprom_word`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=224c04973db1125fcebefffd86115f99f50f8277) (fix by Denis Kirjanov)
+1. [`KMSAN: kernel-usb-infoleak in pcan_usb_pro_init`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=ead16e53c2f0ed946d82d4037c630e2f60f4ab69) (fix by Tomas Bortoli)
+1. [`KMSAN: kernel-usb-infoleak in pcan_usb_pro_send_req`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=30a8beeb3042f49d0537b7050fd21b490166a3d9) (fix by Tomas Bortoli)
+1. [`KMSAN: uninit-value in rtm_dump_nexthop`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=d00ee64e1dcf09b3afefd1340f3e9eb637272714) (fix by David Ahern)
+1. [`KMSAN: uninit-value in batadv_netlink_dump_hardif`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=3ee1bb7aae97324ec9078da1f00cb2176919563f) (fix by Eric Dumazet)
+1. [`KMSAN: uninit-value in rtm_new_nexthop`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=d00ee64e1dcf09b3afefd1340f3e9eb637272714) (fix by David Ahern)
+1. [`KMSAN: uninit-value in batadv_iv_send_outstanding_bat_ogm_packet`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=a15d56a60760aa9dbe26343b9a0ac5228f35d445) (fix by Sven Eckelmann)
 
-Last update: 27.08.2019
+
+Last update: 08.10.2019
