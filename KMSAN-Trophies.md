@@ -183,6 +183,11 @@
 1. [`KMSAN: uninit-value in batadv_netlink_dump_hardif`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=3ee1bb7aae97324ec9078da1f00cb2176919563f) (fix by Eric Dumazet)
 1. [`KMSAN: uninit-value in rtm_new_nexthop`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=d00ee64e1dcf09b3afefd1340f3e9eb637272714) (fix by David Ahern)
 1. [`KMSAN: uninit-value in batadv_iv_send_outstanding_bat_ogm_packet`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=a15d56a60760aa9dbe26343b9a0ac5228f35d445) (fix by Sven Eckelmann)
+1. [`KMSAN: uninit-value in __request_module`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=62794fc4fbf52f2209dc094ea255eaef760e7d01) (fix by Cong Wang)
+1. [`KMSAN: uninit-value in inet_ehash_insert`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=6af1799aaf3f1bc8defedddfa00df3192445bbf3) (fix by Eric Dumazet)
+1. [`KMSAN: uninit-value in mts_usb_probe`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=177238c3d47d54b2ed8f0da7a4290db492f4a057) (fix by Johan Hovold)
+1. [`KMSAN: uninit-value in sr9800_bind`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=77b6d09f4ae66d42cd63b121af67780ae3d1a5e9) (fix by Valentin Vidic)
+1. [`KMSAN: uninit-value in iowarrior_disconnect`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=edc4746f253d907d048de680a621e121517f484b) (fix by Johan Hovold)
 
 
-Last update: 08.10.2019
+Last update: 12.11.2019
