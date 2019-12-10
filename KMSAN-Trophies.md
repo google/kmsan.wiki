@@ -186,8 +186,7 @@
 1. [`KMSAN: uninit-value in batadv_iv_send_outstanding_bat_ogm_packet`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=a15d56a60760aa9dbe26343b9a0ac5228f35d445) (fix by Sven Eckelmann)
 1. [`KMSAN: uninit-value in capi_write`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=fe163e534e5eecdfd7b5920b0dfd24c458ee85d6) (fix by Eric Biggers)
 1. [`KMSAN: uninit-value in sd_init`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=4843a543fad3bf8221cf14e5d5f32d15cee89e84) (fix by Hans Verkuil)
-1. [`KMSAN: uninit-value in __request_module`]
-(https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=62794fc4fbf52f2209dc094ea255eaef760e7d01) (fix by Cong Wang)
+1. [`KMSAN: uninit-value in __request_module`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=62794fc4fbf52f2209dc094ea255eaef760e7d01) (fix by Cong Wang)
 1. [`KMSAN: uninit-value in i2c_w`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=4843a543fad3bf8221cf14e5d5f32d15cee89e84) (fix by Hans Verkuil)
 1. [`KMSAN: uninit-value in inet_ehash_insert`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=6af1799aaf3f1bc8defedddfa00df3192445bbf3) (fix by Eric Dumazet)
 1. [`KMSAN: kernel-usb-infoleak in ttusb_dec_send_command`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=a10feaf8c464c3f9cfdd3a8a7ce17e1c0d498da1) (fix by Tomas Bortoli)
@@ -209,4 +208,4 @@
 1. [`KMSAN: uninit-value in cdc_ncm_set_dgram_size`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=332f989a3b0041b810836c5c3747e59aad7e9d0b) (fix by Oliver Neukum)
 1. [`KMSAN: uninit-value in gf128mul_4k_lle (3)`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=683916f6a84023407761d843048f1aea486b2612) (fix by Jakub Kicinski)
 
-Last update: 12.11.2019
+Last update: 10.12.2019
