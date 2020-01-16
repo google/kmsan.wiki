@@ -208,5 +208,15 @@
 1. [`KMSAN: uninit-value in aesti_encrypt`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=683916f6a84023407761d843048f1aea486b2612) (fix by Jakub Kicinski)
 1. [`KMSAN: uninit-value in gf128mul_4k_lle (3)`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=683916f6a84023407761d843048f1aea486b2612) (fix by Jakub Kicinski)
 1. [`KMSAN: uninit-value in ax88172a_bind`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=a9a51bd727d141a67b589f375fe69d0e54c4fe22) (fix by Oliver Neukum)
+1. [`KMSAN: use-after-free in copyout`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=cf94da6f502d8caecabd56b194541c873c8a7a3c) (fix by Tomas Bortoli)
+1. [`KMSAN: use-after-free in skb_dequeue`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=cf94da6f502d8caecabd56b194541c873c8a7a3c) (fix by Tomas Bortoli)
+1. [`KMSAN: use-after-free in __netif_receive_skb_core`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=cf94da6f502d8caecabd56b194541c873c8a7a3c) (fix by Tomas Bortoli)
+1. [`KMSAN: use-after-free in sk_forced_mem_schedule`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=cf94da6f502d8caecabd56b194541c873c8a7a3c) (fix by Tomas Bortoli)
+1. [`KMSAN: use-after-free in __skb_try_recv_from_queue`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=cf94da6f502d8caecabd56b194541c873c8a7a3c) (fix by Tomas Bortoli)
+1. [`KMSAN: use-after-free in kfree_skb`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=cf94da6f502d8caecabd56b194541c873c8a7a3c) (fix by Tomas Bortoli)
+1. [`KMSAN: use-after-free in netlink_recvmsg`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=cf94da6f502d8caecabd56b194541c873c8a7a3c) (fix by Tomas Bortoli)
+1. [`KMSAN: uninit-value in nf_conntrack_tcp_packet`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=9424e2e7ad93ffffa88f882c9bc5023570904b55) (fix by Eric Dumazet)
+1. [`KMSAN: uninit-value in usbnet_probe`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=78226f6eaac80bf30256a33a4926c194ceefdf36) (fix by Phong Tran)
+1. [`KMSAN: uninit-value in __request_module (2)`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=2dd5616ecdcebdf5a8d007af64e040d4e9214efe) (fix by Eric Dumazet)
 
-Last update: 10.12.2019
+Last update: 16.01.2020
